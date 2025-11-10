@@ -348,3 +348,4 @@
 0:0:0:0:0:0:0:1 - - [10/Nov/2025:17:51:00 -0300] "GET /webapp/index.jsp HTTP/1.1" 200 8524
 0:0:0:0:0:0:0:1 - - [10/Nov/2025:17:51:22 -0300] "POST /webapp/desactivarCuentaServlet HTTP/1.1" 200 -
 0:0:0:0:0:0:0:1 - - [10/Nov/2025:17:51:30 -0300] "POST /webapp/desactivarCuentaServlet HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [10/Nov/2025:18:03:15 -0300] "POST /webapp/desactivarCuentaServlet HTTP/1.1" 200 -
